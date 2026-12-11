@@ -10,7 +10,7 @@
   "jpeg_eoi_offset": 2399,
   "appended_size": 16006,
   "base64_size": 15996,
-  "etag": "\"6b19bdb4-47e7\"",
+  "etag": null,
   "last_modified": "Wed, 09 Dec 2026 20:44:36 GMT",
   "cache_control": "max-age=2592000",
   "content_type": "image/x-ms-bmp"
